@@ -1,0 +1,12 @@
+jupyter
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+plotly
+requests
+sqlalchemy
+openpyxl
+xlsxwriter

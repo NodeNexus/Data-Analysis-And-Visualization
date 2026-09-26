@@ -1,0 +1,9 @@
+# Keys stay out of Git
+apikey.txt
+.env
+ENV.TXT
+
+# Made by the notebooks
+*.db
+.ipynb_checkpoints/
+__pycache__/
