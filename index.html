@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data analysis practicals by Vaishnav Balpande</title>
+<meta name="description" content="Eight practicals about getting data in, cleaning it, asking it questions and drawing the answers.">
+<link rel="canonical" href="https://nodenexus.github.io/Data-Analysis-And-Visualization/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Data analysis practicals by Vaishnav Balpande">
+<meta property="og:description" content="Eight practicals about getting data in, cleaning it, asking it questions and drawing the answers.">
+<meta property="og:url" content="https://nodenexus.github.io/Data-Analysis-And-Visualization/">
+<meta property="og:image" content="https://nodenexus.github.io/Data-Analysis-And-Visualization/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..600&amp;family=Google+Sans+Code:wght@400&amp;display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top wrap">
+<a class="me" href="https://projectsbyvaish.onrender.com"><img src="favicon.svg" alt="" width="34" height="34"><span>Vaishnav Balpande</span></a>
+<nav aria-label="Main"><a class="pill" href="../NodeNexus/">All projects</a><a class="pill dark" href="https://github.com/NodeNexus/Data-Analysis-And-Visualization">GitHub</a></nav>
+</header>
+<main id="main">
+<div class="hero wrap"><h1>Data analysis practicals</h1><p class="lead">Eight practicals about getting data in, cleaning it, asking it questions and drawing the answers.</p><div class="actions"><a class="pill dark" href="https://github.com/NodeNexus/Data-Analysis-And-Visualization">See the code</a><a class="pill" href="#build">Run it yourself</a></div></div>
+<section class="wrap gallery" aria-label="Pictures"><div class="shots first"><figure><img src="shots/forecast.png" alt="Line chart of monthly sales over three years with a forecast for three months" width="990" height="490"><figcaption>Practical 6: three years of sales and an ARIMA forecast for the next three months. It misses the usual fall in January, because this simple model knows no seasons.</figcaption></figure><figure><img src="shots/decomposition.png" alt="Four charts: sales, trend, season and what is left" width="630" height="494"><figcaption>Practical 6: the same sales, taken apart into trend, season and the rest.</figcaption></figure><figure><img src="shots/regression.png" alt="Scatter plot of advertising and sales with a straight line through the points" width="775" height="551"><figcaption>Practical 7: advertising against sales.</figcaption></figure><figure><img src="shots/boxes.png" alt="Box plots of the marks in three subjects" width="690" height="452"><figcaption>Practical 8: marks in three subjects.</figcaption></figure></div></section>
+<section class="part wrap">
+<div class="side"><h2>What it does</h2></div>
+<div><ul class="lines"><li>Loads data from text, CSV, JSON, XML and Excel files, a web service and a database.</li><li>Cleans what is missing, doubled or in the wrong form.</li><li>Finds patterns: correlation, regression, trend and season, and a forecast with ARIMA.</li><li>Draws them with Matplotlib, Seaborn, Plotly and Excel.</li></ul></div>
+</section>
+<section class="part wrap" id="build">
+<div class="side"><h2>Run it</h2></div>
+<div><ol class="steps"><li><div><p>Get the code:</p>
+<pre tabindex="0"><code>git clone https://github.com/NodeNexus/Data-Analysis-And-Visualization.git
+cd Data-Analysis-And-Visualization
+pip install -r requirements.txt
+jupyter lab</code></pre>
+</div></li><li><div>Open a notebook and run it from top to bottom.</div></li><li><div>PRAC4 needs a free key from <a href="https://openweathermap.org/api">OpenWeatherMap</a>. Put it in the environment variable <code>OPENWEATHER_API_KEY</code> or in a file <code>PRAC4/apikey.txt</code>. Git ignores that file.</div></li></ol></div>
+</section>
+<section class="part wrap">
+<div class="side"><h2>The practicals</h2></div>
+<div><div class="panel"><table class="data" role="table"><thead><tr role="row"><th scope="col" role="columnheader">Folder</th><th scope="col" role="columnheader">Topic</th></tr></thead><tbody><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/LAB1">LAB1</a>, <a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/PRAC1">PRAC1</a></td><td role="cell">Python basics, then loading and cleaning TXT, CSV, JSON and XML</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/PRAC2">PRAC2</a></td><td role="cell">Exploring the sales of a superstore in Excel</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/PRAC3">PRAC3</a></td><td role="cell">Changing, grouping and joining tables, correlation and regression</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/PRAC4">PRAC4</a></td><td role="cell">Current and past weather from the OpenWeatherMap service</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/PRAC5">PRAC5</a></td><td role="cell">From Excel into a database and back, with SQLite and SQLAlchemy</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/PRAC6">PRAC6</a></td><td role="cell">Time series: trend, season, smoothing and an ARIMA forecast</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/PRAC7">PRAC7</a></td><td role="cell">Line and scatter plots: does advertising sell? Correlation 0.9988</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/Data-Analysis-And-Visualization/tree/main/PRAC8">PRAC8</a></td><td role="cell">Histograms, box, bar and pie charts, in Python and in Excel</td></tr></tbody></table></div></div>
+</section>
+<section class="part wrap">
+<div class="side"><h2>Good to know</h2></div>
+<div><ul class="lines"><li>The names of people in the student data are invented.</li><li>The sales figures in PRAC7 are a small made-up table. That is why advertising and sales fit together so well.</li></ul></div>
+</section>
+<section class="part wrap">
+<div class="side"><h2>Tested</h2></div>
+<div><div class="text"><p>Every notebook except PRAC4 was run from top to bottom in December 2026 with Python 3.12. PRAC4 needs a key and shows its saved results.</p></div></div>
+</section>
+</main>
+<footer class="end wrap">
+<a class="next" href="../ProjectsByVaishnav/"><span>Next project</span><b>Portfolio</b></a>
+<p class="base"><a href="https://projectsbyvaish.onrender.com">Portfolio</a><a href="../NodeNexus/">All projects</a><a href="https://github.com/NodeNexus">GitHub</a></p>
+</footer>
+<script>if (new URLSearchParams(location.search).has('shot')) document.documentElement.classList.add('shot');</script>
+
+</body>
+</html>
